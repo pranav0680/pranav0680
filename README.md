@@ -76,8 +76,8 @@ Git · GitHub · VS Code · Jupyter
 
 ## 📫 Connect With Me
 
-[LinkedIn](YOUR_LINKEDIN)
+[LinkedIn](https://www.linkedin.com/in/pranav-thorat-1365a332a/)
 
-[GitHub](YOUR_GITHUB)
+[GitHub](https://github.com/pranav0680)
 
-[Email](YOUR_EMAIL)
+[Email](pranavt2024@gmail.com)
